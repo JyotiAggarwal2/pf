@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700&display=swap">
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.11/lib/typed.min.js"></script>
+</head>
+
+<body>
+    <div id="header"></div>
+
+
+    <!-- Blog Page Content for Code Monk Agency -->
+    <div class="max-w-7xl mx-auto px-6 lg:px-0 py-12 font-sans">
+
+        <!-- Hero Section -->
+        <section class="mb-12 text-center">
+            <h1 class="text-4xl lg:text-5xl font-bold text-gray-900 mb-4">Code Monk Agency Blog</h1>
+            <p class="text-gray-600 text-lg lg:text-xl">Insights, tutorials, and updates from our team of expert
+                developers.</p>
+        </section>
+
+        <div class="lg:flex lg:space-x-12">
+
+            <!-- Main Blog Posts -->
+            <div class="lg:flex-1 space-y-8">
+
+                <!-- Featured Post -->
+                <article class="relative bg-gray-100 rounded-xl overflow-hidden shadow-lg">
+                    <img src="https://source.unsplash.com/800x400/?coding,technology" alt="Featured Post"
+                        class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <span class="text-sm text-indigo-600 font-semibold uppercase">Featured</span>
+                        <h2 class="mt-2 text-2xl font-bold text-gray-900 hover:text-indigo-600 transition">Mastering
+                            JavaScript in 2026</h2>
+                        <p class="mt-2 text-gray-700">Learn the latest tips and tricks to write clean, efficient, and
+                            modern JavaScript code for real-world projects.</p>
+                        <a href="#" class="inline-block mt-4 text-indigo-600 font-medium hover:underline">Read More
+                            →</a>
+                    </div>
+                </article>
+
+                <!-- Blog Grid -->
+                <div class="grid md:grid-cols-2 gap-8">
+                    <article class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition">
+                        <img src="https://source.unsplash.com/400x250/?programming" alt="Post Image"
+                            class="w-full h-48 object-cover">
+                        <div class="p-5">
+                            <span class="text-sm text-indigo-600 font-semibold uppercase">Tutorial</span>
+                            <h3 class="mt-2 text-xl font-bold text-gray-900 hover:text-indigo-600 transition">
+                                Understanding Tailwind CSS Grid</h3>
+                            <p class="mt-1 text-gray-700 text-sm">A complete guide to building responsive layouts
+                                quickly using Tailwind CSS grid utilities.</p>
+                            <a href="#" class="text-indigo-600 font-medium hover:underline mt-2 inline-block">Read More
+                                →</a>
+                        </div>
+                    </article>
+
+                    <article class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition">
+                        <img src="https://source.unsplash.com/400x250/?coding,laptop" alt="Post Image"
+                            class="w-full h-48 object-cover">
+                        <div class="p-5">
+                            <span class="text-sm text-indigo-600 font-semibold uppercase">News</span>
+                            <h3 class="mt-2 text-xl font-bold text-gray-900 hover:text-indigo-600 transition">Top 10
+                                Tools Every Developer Should Know</h3>
+                            <p class="mt-1 text-gray-700 text-sm">Discover the latest tools, frameworks, and software
+                                that can supercharge your development workflow.</p>
+                            <a href="#" class="text-indigo-600 font-medium hover:underline mt-2 inline-block">Read More
+                                →</a>
+                        </div>
+                    </article>
+
+                    <article class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition">
+                        <img src="https://source.unsplash.com/400x250/?technology,code" alt="Post Image"
+                            class="w-full h-48 object-cover">
+                        <div class="p-5">
+                            <span class="text-sm text-indigo-600 font-semibold uppercase">Case Study</span>
+                            <h3 class="mt-2 text-xl font-bold text-gray-900 hover:text-indigo-600 transition">How Code
+                                Monk Boosted Startup Efficiency</h3>
+                            <p class="mt-1 text-gray-700 text-sm">A detailed case study of how we helped a startup
+                                streamline its development process and launch faster.</p>
+                            <a href="#" class="text-indigo-600 font-medium hover:underline mt-2 inline-block">Read More
+                                →</a>
+                        </div>
+                    </article>
+
+                    <article class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition">
+                        <img src="https://source.unsplash.com/400x250/?developer,workspace" alt="Post Image"
+                            class="w-full h-48 object-cover">
+                        <div class="p-5">
+                            <span class="text-sm text-indigo-600 font-semibold uppercase">Tips</span>
+                            <h3 class="mt-2 text-xl font-bold text-gray-900 hover:text-indigo-600 transition">5
+                                Productivity Hacks for Developers</h3>
+                            <p class="mt-1 text-gray-700 text-sm">Simple yet effective techniques to improve focus and
+                                coding efficiency in your daily workflow.</p>
+                            <a href="#" class="text-indigo-600 font-medium hover:underline mt-2 inline-block">Read More
+                                →</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <!-- Sidebar -->
+            <aside class="lg:w-80 mt-10 lg:mt-0 space-y-8">
+
+                <!-- Search -->
+                <div class="bg-white p-6 rounded-xl shadow-md">
+                    <h4 class="font-semibold text-lg text-gray-900 mb-4">Search</h4>
+                    <input type="text" placeholder="Search posts..."
+                        class="w-full border border-gray-300 rounded-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                </div>
+
+                <!-- Categories -->
+                <div class="bg-white p-6 rounded-xl shadow-md">
+                    <h4 class="font-semibold text-lg text-gray-900 mb-4">Categories</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-700 hover:text-indigo-600">Tutorials</a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-indigo-600">News</a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-indigo-600">Case Studies</a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-indigo-600">Tips & Tricks</a></li>
+                    </ul>
+                </div>
+
+                <!-- Recent Posts -->
+                <div class="bg-white p-6 rounded-xl shadow-md">
+                    <h4 class="font-semibold text-lg text-gray-900 mb-4">Recent Posts</h4>
+                    <ul class="space-y-4">
+                        <li class="flex items-center space-x-3">
+                            <img src="https://source.unsplash.com/50x50/?code" alt="post"
+                                class="w-12 h-12 rounded object-cover">
+                            <a href="#" class="text-gray-700 hover:text-indigo-600 text-sm">Building a Portfolio Website
+                                in 2026</a>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <img src="https://source.unsplash.com/50x50/?laptop" alt="post"
+                                class="w-12 h-12 rounded object-cover">
+                            <a href="#" class="text-gray-700 hover:text-indigo-600 text-sm">Understanding React
+                                Hooks</a>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <img src="https://source.unsplash.com/50x50/?javascript" alt="post"
+                                class="w-12 h-12 rounded object-cover">
+                            <a href="#" class="text-gray-700 hover:text-indigo-600 text-sm">10 JS Tips Every Developer
+                                Should Know</a>
+                        </li>
+                    </ul>
+                </div>
+
+            </aside>
+
+        </div>
+    </div>
+
+
+    <div>
+        <svg class="waves" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+            viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto">
+            <defs>
+                <path id="gentle-wave" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" />
+            </defs>
+            <g class="parallax">
+                <use xlink:href="#gentle-wave" x="48" y="0" fill="#4B5563" />
+                <use xlink:href="#gentle-wave" x="48" y="3" fill="#374151" />o
+                <use xlink:href="#gentle-wave" x="48" y="5" fill="#1F2937" />
+                <use xlink:href="#gentle-wave" x="48" y="7" fill="#111827" />
+            </g>
+        </svg>
+    </div>
+    <!--Waves end-->
+    <style>
+        .waves {
+            position: relative;
+            width: 100%;
+            height: 15vh;
+            margin-bottom: -7px;
+            /*Fix for safari gap*/
+            min-height: 100px;
+            max-height: 150px;
+        }
+
+        .content {
+            position: relative;
+            height: 20vh;
+            text-align: center;
+            background-color: gray;
+        }
+
+        /* Animation */
+
+        .parallax>use {
+            animation: move-forever 25s cubic-bezier(.55, .5, .45, .5) infinite;
+        }
+
+        .parallax>use:nth-child(1) {
+            animation-delay: -2s;
+            animation-duration: 7s;
+        }
+
+        .parallax>use:nth-child(2) {
+            animation-delay: -3s;
+            animation-duration: 10s;
+        }
+
+        .parallax>use:nth-child(3) {
+            animation-delay: -4s;
+            animation-duration: 13s;
+        }
+
+        .parallax>use:nth-child(4) {
+            animation-delay: -5s;
+            animation-duration: 20s;
+        }
+
+        @keyframes move-forever {
+            0% {
+                transform: translate3d(-90px, 0, 0);
+            }
+
+            100% {
+                transform: translate3d(85px, 0, 0);
+            }
+        }
+
+        /*Shrinking for mobile*/
+        @media (max-width: 768px) {
+            .waves {
+                height: 40px;
+                min-height: 40px;
+            }
+
+            .content {
+                height: 30vh;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+        }
+    </style>
+
+
+    <div id="footer"></div>
+
+  <script>
+    fetch("/components/header.html")
+      .then(res => res.text())
+      .then(data => document.getElementById("header").innerHTML = data);
+
+    fetch("/components/footer.html")
+      .then(res => res.text())
+      .then(data => document.getElementById("footer").innerHTML = data);
+  </script>
+
+  <script src="/assets/js/main.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Services | Code Monk</title>
+  <meta name="description" content="Code Monk builds scalable, secure, and high-performance digital products for startups and enterprises." />
+  <meta name="robots" content="index, follow" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* Subtle background shapes for a professional look */
+    .bg-shape {
+      position: absolute;
+      border-radius: 50%;
+      opacity: 0.05;
+      pointer-events: none;
+      z-index: -1;
+    }
+
+    .shape-1 { width: 300px; height: 300px; background: #2563eb; top: -50px; left: -50px; }
+    .shape-2 { width: 200px; height: 200px; background: #3b82f6; bottom: 100px; right: -50px; }
+    .shape-3 { width: 250px; height: 250px; background: #60a5fa; top: 400px; left: 50%; transform: translateX(-50%); }
+
+    /* Card hover animations */
+    .service-card {
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+    }
+
+    /* Smooth fade-in on scroll */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: all 0.8s ease-out;
+    }
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Icons subtle hover lift */
+    .service-icon {
+      transition: transform 0.3s ease;
+    }
+    .service-card:hover .service-icon {
+      transform: translateY(-4px);
+    }
+  </style>
+</head>
+
+<body class="font-[Inter,sans-serif] text-gray-900 antialiased relative overflow-x-hidden">
+
+<!-- Background Shapes -->
+<div class="bg-shape shape-1"></div>
+<div class="bg-shape shape-2"></div>
+<div class="bg-shape shape-3"></div>
+
+<!-- HEADER -->
+<div id="header"></div>
+
+<main>
+
+<!-- ================= HERO ================= -->
+<section class="pt-20 pb-16 border-b border-gray-200 relative">
+  <div class="max-w-6xl mx-auto px-6 fade-in">
+    <span class="text-sm font-semibold tracking-wide text-blue-600 uppercase">
+      Our Services
+    </span>
+
+    <h1 class="mt-4 text-4xl md:text-5xl font-semibold leading-tight max-w-3xl">
+      Engineers Who Build Reliable, Scalable Digital Products
+    </h1>    
+
+    <div class="mt-10 flex justify-left gap-4">
+      <a href="/contact.html"
+         class="bg-blue-600 text-white px-8 py-4 rounded-full font-medium hover:bg-blue-700 transition">
+        Start a project
+      </a>
+      <a href="#services"
+         class="px-8 py-4 rounded-full border font-medium hover:bg-gray-100 transition">
+        Explore services
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICES GRID ================= -->
+<section id="services" class="py-20 bg-gray-50 relative">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <div class="text-center max-w-3xl mx-auto mb-14 fade-in">
+      <h2 class="text-3xl md:text-4xl font-semibold">
+        What we help you build
+      </h2>
+      <p class="mt-4 text-gray-600 text-lg">
+        End-to-end engineering services designed to reduce risk,
+        accelerate delivery, and support long-term growth.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+      <!-- Cards with subtle shadow and icon animation -->
+      <div class="bg-white border rounded-2xl p-10 service-card fade-in">
+        <i class="ri-code-s-slash-line text-3xl text-blue-600 service-icon"></i>
+        <h3 class="text-xl font-semibold mt-6 mb-4">Custom Software Development</h3>
+        <p class="text-gray-600 mb-6">
+          We design and build reliable, scalable software systems tailored
+          to your business requirements.
+        </p>
+        <ul class="text-sm text-gray-600 space-y-2">
+          <li>• Backend & API development</li>
+          <li>• Microservices & modular architectures</li>
+          <li>• Legacy modernization</li>
+        </ul>
+      </div>
+
+      <div class="bg-white border rounded-2xl p-10 service-card fade-in delay-100">
+        <i class="ri-layout-4-line text-3xl text-blue-600 service-icon"></i>
+        <h3 class="text-xl font-semibold mt-6 mb-4">Web & Mobile Applications</h3>
+        <p class="text-gray-600 mb-6">
+          High-performance applications built with usability, accessibility,
+          and maintainability in mind.
+        </p>
+        <ul class="text-sm text-gray-600 space-y-2">
+          <li>• React, Next.js, and modern frontend stacks</li>
+          <li>• Mobile-ready & responsive design</li>
+          <li>• Performance optimization</li>
+        </ul>
+      </div>
+
+      <div class="bg-white border rounded-2xl p-10 service-card fade-in delay-200">
+        <i class="ri-cloud-line text-3xl text-blue-600 service-icon"></i>
+        <h3 class="text-xl font-semibold mt-6 mb-4">Cloud & DevOps</h3>
+        <p class="text-gray-600 mb-6">
+          Cloud-native infrastructure and automation that ensures
+          reliability, scalability, and fast deployments.
+        </p>
+        <ul class="text-sm text-gray-600 space-y-2">
+          <li>• AWS, GCP, Azure</li>
+          <li>• CI/CD pipelines & automation</li>
+          <li>• Infrastructure as Code</li>
+        </ul>
+      </div>
+
+      <div class="bg-white border rounded-2xl p-10 service-card fade-in delay-300">
+        <i class="ri-shield-check-line text-3xl text-blue-600 service-icon"></i>
+        <h3 class="text-xl font-semibold mt-6 mb-4">Security & Compliance</h3>
+        <p class="text-gray-600 mb-6">
+          Secure-by-default engineering with proactive risk identification
+          and compliance-ready practices.
+        </p>
+        <ul class="text-sm text-gray-600 space-y-2">
+          <li>• Secure coding standards</li>
+          <li>• Vulnerability & dependency scanning</li>
+          <li>• Compliance readiness (SOC2, ISO)</li>
+        </ul>
+      </div>
+
+      <div class="bg-white border rounded-2xl p-10 service-card fade-in delay-400">
+        <i class="ri-bar-chart-line text-3xl text-blue-600 service-icon"></i>
+        <h3 class="text-xl font-semibold mt-6 mb-4">Data & Analytics</h3>
+        <p class="text-gray-600 mb-6">
+          Turn raw data into insights with reliable pipelines,
+          dashboards, and analytics systems.
+        </p>
+        <ul class="text-sm text-gray-600 space-y-2">
+          <li>• Data pipelines & ETL</li>
+          <li>• Dashboards & reporting</li>
+          <li>• Business intelligence</li>
+        </ul>
+      </div>
+
+      <div class="bg-white border rounded-2xl p-10 service-card fade-in delay-500">
+        <i class="ri-team-line text-3xl text-blue-600 service-icon"></i>
+        <h3 class="text-xl font-semibold mt-6 mb-4">Dedicated Engineering Teams</h3>
+        <p class="text-gray-600 mb-6">
+          Experienced engineers who integrate seamlessly into your
+          workflows and delivery processes.
+        </p>
+        <ul class="text-sm text-gray-600 space-y-2">
+          <li>• Flexible engagement models</li>
+          <li>• Long-term ownership</li>
+          <li>• High communication standards</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROCESS ================= -->
+<section class="py-20 bg-gray-50 relative">
+  <div class="max-w-6xl mx-auto px-6 fade-in">
+
+    <div class="max-w-3xl mb-16">
+      <span class="text-sm font-semibold tracking-wide text-blue-600 uppercase">
+        How we work
+      </span>
+      <h2 class="mt-4 text-3xl md:text-4xl font-semibold leading-tight">
+        A delivery process built for clarity, speed, and quality
+      </h2>
+      <p class="mt-6 text-lg text-gray-600">
+        Our structured approach ensures predictable outcomes while
+        staying flexible to evolving product needs.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-10">
+      <div class="bg-white border border-gray-200 rounded-xl p-8 service-card fade-in">
+        <div class="flex items-center gap-3 mb-6">
+          <span class="text-blue-600 text-sm font-semibold">01</span>
+          <span class="h-px flex-1 bg-gray-200"></span>
+        </div>
+        <h4 class="text-lg font-semibold mb-3">Discovery & Alignment</h4>
+        <p class="text-gray-600 text-sm leading-relaxed">
+          We understand your business goals, users, and technical constraints
+          to align expectations and define success.
+        </p>
+      </div>
+
+      <div class="bg-white border border-gray-200 rounded-xl p-8 service-card fade-in delay-100">
+        <div class="flex items-center gap-3 mb-6">
+          <span class="text-blue-600 text-sm font-semibold">02</span>
+          <span class="h-px flex-1 bg-gray-200"></span>
+        </div>
+        <h4 class="text-lg font-semibold mb-3">Design & Architecture</h4>
+        <p class="text-gray-600 text-sm leading-relaxed">
+          We design scalable architectures and intuitive interfaces
+          that balance usability, performance, and maintainability.
+        </p>
+      </div>
+
+      <div class="bg-white border border-gray-200 rounded-xl p-8 service-card fade-in delay-200">
+        <div class="flex items-center gap-3 mb-6">
+          <span class="text-blue-600 text-sm font-semibold">03</span>
+          <span class="h-px flex-1 bg-gray-200"></span>
+        </div>
+        <h4 class="text-lg font-semibold mb-3">Build & Iterate</h4>
+        <p class="text-gray-600 text-sm leading-relaxed">
+          Our engineers build in iterations with regular demos,
+          reviews, and continuous feedback loops.
+        </p>
+      </div>
+
+      <div class="bg-white border border-gray-200 rounded-xl p-8 service-card fade-in delay-300">
+        <div class="flex items-center gap-3 mb-6">
+          <span class="text-blue-600 text-sm font-semibold">04</span>
+          <span class="h-px flex-1 bg-gray-200"></span>
+        </div>
+        <h4 class="text-lg font-semibold mb-3">Launch & Scale</h4>
+        <p class="text-gray-600 text-sm leading-relaxed">
+          We support deployment, monitoring, optimization,
+          and long-term scaling as your product grows.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA ================= -->
+<section class="py-20 border-t border-gray-200 relative fade-in">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="bg-gray-900 rounded-3xl px-10 py-16 text-center text-white shadow-lg transition-transform hover:scale-105">
+      <h2 class="text-3xl md:text-4xl font-semibold max-w-2xl mx-auto leading-tight">
+        Ready to build with confidence?
+      </h2>
+
+      <p class="mt-6 text-gray-300 max-w-xl mx-auto text-lg">
+        Whether you’re launching a new product or scaling an existing platform,
+        our team is ready to partner with you.
+      </p>
+
+      <div class="mt-10 flex justify-center gap-4 flex-wrap">
+        <a href="/contact.html"
+           class="bg-white text-gray-900 px-10 py-4 rounded-full font-medium hover:bg-gray-100 transition">
+          Talk to our team
+        </a>
+
+        <a href="/portfolio.html"
+           class="border border-gray-600 px-10 py-4 rounded-full font-medium text-white hover:border-gray-400 transition">
+          View our work
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<div id="footer"></div>
+
+<script>
+  fetch("/components/header.html")
+    .then(r => r.text())
+    .then(d => document.getElementById("header").innerHTML = d);
+
+  fetch("/components/footer.html")
+    .then(r => r.text())
+    .then(d => document.getElementById("footer").innerHTML = d);
+
+  // Fade-in on scroll
+  const faders = document.querySelectorAll('.fade-in');
+  const appearOptions = { threshold: 0.2 };
+  const appearOnScroll = new IntersectionObserver((entries, observer) => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('visible');
+      observer.unobserve(entry.target);
+    });
+  }, appearOptions);
+  faders.forEach(fader => appearOnScroll.observe(fader));
+</script>
+
+<script src="/assets/js/main.js"></script>
+
+</body>
+</html>
